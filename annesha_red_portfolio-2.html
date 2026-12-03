@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Annesha's personal portfolio in technology, software, LLMs, and product thinking.">
+<title>Annesha | One Idea at a Time</title>
+<style>
+:root{--red:#c81420;--deep:#850b15;--cream:#fff0e8;--pink:#ffd8cf;--glass:rgba(255,235,226,.13);--line:rgba(255,240,232,.23)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--red);color:var(--cream);font-family:Inter,Arial,Helvetica,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1180px,91%);margin:auto}
+header{position:sticky;top:14px;z-index:5;width:min(920px,94%);margin:18px auto 0;padding:10px 14px;border:1px solid var(--line);border-radius:30px;background:rgba(133,11,21,.72);backdrop-filter:blur(15px);display:flex;align-items:center;justify-content:space-between;gap:12px;box-shadow:0 8px 35px #65050d30}
+.brand{font-weight:900;letter-spacing:2px;padding:8px 12px}.brand span{color:#ffc2b5}
+nav{display:flex;gap:5px;align-items:center;flex-wrap:wrap}nav a{padding:9px 12px;border-radius:22px;font-size:.82rem;letter-spacing:.5px;color:#ffe5dc}nav a:hover,nav a.active{background:rgba(255,235,226,.16)}
+.hero{min-height:650px;padding:65px 0 45px;display:flex;flex-direction:column;align-items:center;text-align:center;position:relative;overflow:hidden}
+.eyebrow{text-transform:uppercase;letter-spacing:4px;font-size:.9rem;font-weight:700;color:#ffe0d5}
+.hero h1{font-size:clamp(3.2rem,9vw,7.6rem);line-height:.92;letter-spacing:-.055em;text-transform:uppercase;font-weight:950;margin:24px 0 22px;text-shadow:0 5px 0 rgba(99,0,8,.1)}
+.hero h1 span{display:block;color:#fff0e8}
+.lead{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:clamp(1rem,2vw,1.25rem);max-width:760px;color:#ffe0d6;margin:0 auto}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:27px}
+.btn{display:inline-block;padding:12px 19px;border-radius:30px;background:var(--cream);color:var(--deep);font-weight:800;border:1px solid var(--cream);transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-3px);background:white}.btn.outline{background:transparent;color:var(--cream);border-color:var(--line)}
+.scene{position:relative;width:100%;max-width:1080px;height:260px;margin:38px auto 0;border-bottom:8px solid #ff9b83;border-radius:5px;background:linear-gradient(180deg,rgba(255,125,106,.16),rgba(87,0,9,.22));display:flex;align-items:flex-end;justify-content:center;gap:16px;overflow:hidden}
+.scene:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 100px,rgba(255,220,210,.04) 101px 103px)}
+.desk{position:absolute;bottom:0;width:100%;height:14px;background:#ff9b83;box-shadow:0 -5px 18px #ff9b8330}
+.books{position:absolute;left:4%;bottom:14px;display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.book{height:28px;padding:3px 13px;background:#7b0b15;border:1px solid #ffb1a0;color:#ffe2d8;font-size:.78rem;font-weight:700;box-shadow:0 4px 5px #4d000533}
+.book:nth-child(1){width:150px}.book:nth-child(2){width:185px}.book:nth-child(3){width:215px}
+.laptop{position:relative;z-index:1;width:230px;height:145px;border:7px solid #6b1118;border-bottom-width:12px;border-radius:12px 12px 4px 4px;background:linear-gradient(145deg,#3e0c12,#8b2730);display:flex;align-items:center;justify-content:center;box-shadow:0 12px 30px #53000b55}
+.laptop:after{content:"";position:absolute;bottom:-21px;left:-22px;right:-22px;height:12px;background:#f5b3a3;border-radius:3px 3px 12px 12px}
+.laptop-mark{font-size:3rem;color:#ffd7cd}.plant{position:absolute;bottom:14px;font-size:5rem;filter:drop-shadow(0 8px 4px #60000b33)}.plant.left{left:1%}.plant.right{right:3%}
+.scroll{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);background:#6e0a13;border:1px solid var(--line);padding:5px 15px;border-radius:22px;font-size:.75rem;letter-spacing:2px}
+section.content{padding:72px 0;border-top:1px solid var(--line)}.section-kicker{font-size:.78rem;letter-spacing:3px;text-transform:uppercase;color:#ffc3b6;font-weight:800}
+h2{font-size:clamp(2.3rem,5vw,4rem);line-height:1;margin:12px 0 16px;letter-spacing:-.04em}.intro{max-width:760px;color:#ffe0d6;font-size:1.08rem}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}
+.card{padding:25px;border:1px solid var(--line);border-radius:20px;background:var(--glass);box-shadow:0 14px 30px #65050d12}
+.card .label{font-size:.75rem;text-transform:uppercase;letter-spacing:2px;color:#ffc2b5;font-weight:800}
+.card h3{font-size:1.35rem;margin:9px 0 5px}.card p{margin:8px 0;color:#ffe0d6}.meta{font-size:.88rem;color:#ffc9be!important}
+.pills{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}.pills span{border:1px solid var(--line);background:rgba(255,240,232,.08);border-radius:25px;padding:8px 13px;font-size:.9rem}
+.project-feature{display:flex;justify-content:space-between;align-items:flex-start;gap:20px}.project-icon{font-size:2.3rem;background:rgba(255,240,232,.12);border:1px solid var(--line);border-radius:17px;padding:13px}
+footer{padding:28px 0 36px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#ffd2c8;font-size:.88rem}
+@media(max-width:700px){header{align-items:flex-start;flex-direction:column;border-radius:20px}nav{gap:2px}nav a{font-size:.72rem;padding:8px}.hero{min-height:auto;padding-top:65px}.scene{height:220px}.books{left:2%;transform:scale(.72);transform-origin:bottom left}.plant{font-size:3.5rem}.laptop{width:180px;height:120px}.cards{grid-template-columns:1fr}.project-feature{flex-direction:column}section.content{padding:52px 0}}
+</style>
+</head>
+<body>
+<header><a class="brand" href="#home">ANNESHA<span> ♡</span></a><nav><a class="active" href="#home">⌂ HOME</a><a href="#about">ABOUT</a><a href="#experience">EXPERIENCE</a><a href="#portfolio">PORTFOLIO</a><a href="#skills">SKILLS</a><a href="#contact">CONTACT</a></nav></header>
+<main>
+<section class="hero wrap" id="home">
+  <div class="eyebrow">Hi, I'm Annesha ♡</div>
+  <h1>One Idea<br><span>at a Time.</span></h1>
+  <p class="lead">Software Engineer, Large Language Models (LLMs), and Product.</p>
+  <div class="hero-actions"><a class="btn" href="#portfolio">Explore my portfolio ↓</a><a class="btn outline" href="#about">A little about me</a></div>
+  <div class="scene" aria-label="Illustration of a creative desk with books and a laptop"><div class="books"><div class="book">SOFTWARE</div><div class="book">LLMs & AI</div><div class="book">IDEAS → PRODUCTS</div></div><div class="plant left">🪴</div><div class="laptop"><div class="laptop-mark">&lt;/&gt;</div></div><div class="plant right">🌿</div><div class="desk"></div></div>
+  <div class="scroll">↓ SCROLL</div>
+</section>
+<section class="content" id="about"><div class="wrap"><div class="section-kicker">01 / About</div><h2>Tech, with a human touch.</h2><p class="intro">I’m exploring technology by learning, experimenting, and building. Right now, I’m working on an LLM-based project using Retrieval-Augmented Generation (RAG). I want the things I create to feel real—useful, thoughtful, and a little more human. One idea at a time.</p><div class="cards"><article class="card"><div class="label">Education</div><h3>Assam Royal Global University</h3><p class="meta">Guwahati, Assam · Undergraduate studies</p><p>Building my foundation in technology, logical thinking, and problem-solving while learning through practical projects.</p></article></div></div></section>
+<section class="content" id="experience"><div class="wrap"><div class="section-kicker">02 / Experience</div><h2>Learning beyond the classroom.</h2><p class="intro">Experiences that helped me explore communication, data, and how ideas connect with people.</p><div class="cards"><article class="card"><div class="label">Remote experience</div><h3>Brand Ambassador · MyCaptain</h3><p class="meta">Remote</p><p>Promoted MyCaptain’s learning programs, encouraged students to explore skill-development opportunities, and built connections through student outreach.</p></article><article class="card"><div class="label">Remote experience</div><h3>Data Storytelling Intern · IIT Mandi</h3><p class="meta">Remote</p><p>Explored how data can be communicated as a clear, meaningful story to help people understand insights and make better decisions.</p></article></div></div></section>
+<section class="content" id="portfolio"><div class="wrap"><div class="section-kicker">03 / Portfolio</div><h2>Ideas in progress.</h2><p class="intro">A growing collection of things I’m learning and building.</p><article class="card" style="margin-top:26px"><div class="project-feature"><div><div class="label">Current learning project</div><h3>LLM Project with RAG</h3><p>I’m exploring how a Large Language Model can use retrieved information to create more relevant, context-aware responses. This project is a work in progress as I learn and build step by step.</p><div class="pills"><span>LLMs</span><span>RAG</span><span>Python</span><span>APIs</span></div></div><div class="project-icon">&lt;/&gt;</div></div></article><article class="card" style="margin-top:18px"><div class="label">Project concept</div><h3>AI Career Exploration Assistant</h3><p>A beginner-friendly project concept to help people explore career paths and possible next steps based on their interests.</p></article></div></section>
+<section class="content" id="skills"><div class="wrap"><div class="section-kicker">04 / Skills & interests</div><h2>What I’m exploring.</h2><p class="intro">A snapshot of my current learning journey—not a claim of expertise in every area.</p><div class="pills"><span>Python</span><span>Software Development</span><span>Large Language Models</span><span>Retrieval-Augmented Generation (RAG)</span><span>APIs</span><span>Data Storytelling</span><span>Product Thinking</span><span>Technology & Management</span></div></div></section>
+<section class="content" id="contact"><div class="wrap"><div class="section-kicker">05 / Contact</div><h2>Let’s make something meaningful.</h2><p class="intro">Open to connecting with people who enjoy learning, building, and exploring thoughtful ideas in technology.</p><div class="hero-actions" style="justify-content:flex-start"><a class="btn" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a class="btn outline" href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a></div><p class="meta">Remember to replace these general links with your profile URLs before publishing.</p></div></section>
+</main>
+<footer class="wrap"><span>© 2026 Annesha</span><span>One idea at a time. ♡</span></footer>
+</body></html>
