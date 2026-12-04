@@ -40,11 +40,93 @@ h2{font-size:clamp(2.3rem,5vw,4rem);line-height:1;margin:12px 0 16px;letter-spac
 .pills{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}.pills span{border:1px solid var(--line);background:rgba(255,240,232,.08);border-radius:25px;padding:8px 13px;font-size:.9rem}
 .project-feature{display:flex;justify-content:space-between;align-items:flex-start;gap:20px}.project-icon{font-size:2.3rem;background:rgba(255,240,232,.12);border:1px solid var(--line);border-radius:17px;padding:13px}
 footer{padding:28px 0 36px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#ffd2c8;font-size:.88rem}
-@media(max-width:700px){header{align-items:flex-start;flex-direction:column;border-radius:20px}nav{gap:2px}nav a{font-size:.72rem;padding:8px}.hero{min-height:auto;padding-top:65px}.scene{height:220px}.books{left:2%;transform:scale(.72);transform-origin:bottom left}.plant{font-size:3.5rem}.laptop{width:180px;height:120px}.cards{grid-template-columns:1fr}.project-feature{flex-direction:column}section.content{padding:52px 0}}
+@media(max-width:700px){header{align-items:flex-start;flex-direction:column;border-radius:20px}nav{gap:2px}nav a{font-size:.72rem;padding:8px}.hero{min-height:auto;padding-top:65px}.scene{height:220px}.books{left:2%;transform:scale(.72);transform-origin:bottom left}.plant{font-size:3.5rem}.laptop{width:180px;height:120px}.cards{grid-template-columns:1fr}.project-feature{flex-direction:column}section.content{padding:52px 0}/* TECH TOOLKIT */
+
+#toolkit {
+    padding: 70px 7%;
+    background: transparent;
+}
+
+#toolkit .toolkit-title {
+    font-size: 2.2rem;
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+#toolkit .toolkit-subtitle {
+    text-align: center;
+    margin-bottom: 40px;
+    opacity: 0.75;
+}
+
+#toolkit .toolkit-row {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 25px;
+    align-items: center;
+    padding: 25px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+#toolkit .toolkit-category {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--pink);
+}
+
+#toolkit .toolkit-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+#toolkit .toolkit-skill {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 9px;
+    min-width: 82px;
+    padding: 14px 10px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    transition: transform 0.25s ease;
+}
+
+#toolkit .toolkit-skill:hover {
+    transform: translateY(-5px);
+}
+
+#toolkit .toolkit-skill img {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+}
+
+#toolkit .toolkit-skill span {
+    font-size: 0.82rem;
+    text-align: center;
+}
+
+@media (max-width: 700px) {
+    #toolkit .toolkit-row {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    #toolkit .toolkit-skill {
+        min-width: 72px;
+        padding: 10px 5px;
+    }
+
+    #toolkit .toolkit-skill img {
+        width: 32px;
+        height: 32px;
+    }
+}
 </style>
 </head>
 <body>
-<header><a class="brand" href="#home">ANNESHA<span> ♡</span></a><nav><a class="active" href="#home">⌂ HOME</a><a href="#about">ABOUT</a><a href="#experience">EXPERIENCE</a><a href="#portfolio">PORTFOLIO</a><a href="#skills">SKILLS</a><a href="#contact">CONTACT</a></nav></header>
+<header><a class="brand" href="#home">ANNESHA<span> ♡</span></a><nav><a class="active" href="#home">⌂ HOME</a><a href="#about">ABOUT</a><a href="#experience">EXPERIENCE</a><a href="#portfolio">PORTFOLIO</a><a href="#skills">SKILLS</a><a href="#toolkit">TOOLKIT</a> <a href="#contact">CONTACT</a></nav></header>
 <main>
 <section class="hero wrap" id="home">
   <div class="eyebrow">Hi, I'm Annesha ♡</div>
@@ -55,36 +137,34 @@ footer{padding:28px 0 36px;display:flex;justify-content:space-between;gap:12px;f
   <div class="scroll">↓ SCROLL</div>
 </section>
 <section class="content" id="about"><div class="wrap"><div class="section-kicker">01 / About</div><h2>Tech with a human touch.</h2><p class="intro">I’m exploring technology by learning, experimenting and building. Right now, I’m working on an LLM-based project using Retrieval-Augmented Generation (RAG). Building things that are useful, thoughtful, and made for people. One idea at a time.</p><div class="cards"><article class="card"><div class="label">Education</div><h3>Assam Royal Global University</h3><p class="meta">Guwahati, Assam · Undergraduate studies</p><p>Building my foundation in technology, logical thinking, and problem-solving while learning through practical projects.</p></article></div></div></section>
-<section class="content" id="experience"><div class="wrap"><div class="section-kicker">02 / Experience</div><h2>Learning beyond the classroom.</h2><p class="intro">Experiences that helped me explore communication, data, and how ideas connect with people.</p><div class="cards"><article class="card"><div class="label">Remote experience</div><h3>Brand Ambassador · MyCaptain</h3><p class="meta">Remote</p><p>Promoted MyCaptain’s learning programs, encouraged students to explore skill-development opportunities, and built connections through student outreach.</p></article><article class="card"><div class="label">Remote experience</div><h3>Data analytics Intern · IIT Mandi</h3><p class="meta">Remote</p><p>collaborated with a team on a data analytics project,working on data exploration, analysis and data visualization to identify patterns and present findingsthrough clear, meaningful visual stories .</p></article></div></div></section>
+<section class="content" id="experience"><div class="wrap"><div class="section-kicker">02 / Experience</div><h2>Learning beyond the classroom.</h2><p class="intro">Experiences that helped me explore communication, data, and how ideas connect with people.</p><div class="cards"><article class="card"><div class="label">Remote experience</div><h3>Brand Ambassador · MyCaptain</h3><p class="meta">Remote</p><p>Promoted MyCaptain’s learning programs, encouraged students to explore skill-development opportunities, and built connections through student outreach.</p></article><article class="card"><div class="label">Remote experience</div><h3>Data analytics Intern · IIT Mandi</h3><p class="meta">Remote</p><p>collaborated with a team on a data analytics project,working on data exploration, analysis and data visualization to identify patterns and present findingsthrough clear, meaningful visual stories .</p></article> <article class="card" style="margin-top:18px">
+    <div class="project-feature">
+        <div>
+            <div class="label">Kaggle · Machine Learning Project</div>
+
+            <h3>Credit Risk Prediction | XGBoost &amp; Machine Learning</h3>
+
+            <p>
+                Built an XGBoost model on 50,000+ records using Python
+                and Scikit-learn, achieving 88% AUC-ROC.
+            </p>
+
+            <div class="pills">
+                <span>Python</span>
+                <span>XGBoost</span>
+                <span>Scikit-learn</span>
+                <span>AUC-ROC</span>
+            </div>
+        </div>
+
+        <div class="project-icon">📊</div>
+    </div></article>  </div></div></section>
 <section class="content" id="portfolio"><div class="wrap"><div class="section-kicker">03 / Portfolio</div><h2>Ideas in progress.</h2><p class="intro">A growing collection of things I’m learning and building.</p><article class="card" style="margin-top:26px"><div class="project-feature"><div><div class="label">Current learning project</div><h3>LLM Project with RAG</h3><p>I’m exploring how a Large Language Model can use retrieved information to create more relevant, context-aware responses. This project is a work in progress as I learn and build step by step.</p><div class="pills"><span>LLMs</span><span>RAG</span><span>Python</span><span>APIs</span></div></div><div class="project-icon">&lt;/&gt;</div></div></article><article class="card" style="margin-top:18px"><div class="label">Project concept</div><h3>AI Career Exploration Assistant</h3><p>A beginner-friendly project concept to help people explore career paths and possible next steps based on their interests.</p></article></div></section>
 <section class="content" id="skills"><div class="wrap"><div class="section-kicker">04 / Skills & interests</div><h2>What I’m exploring.</h2><p class="intro">A snapshot of my current learning journey—not a claim of expertise in every area.</p><div class="pills"><span>Python</span><span>Software Development</span><span>Large Language Models</span><span>Retrieval-Augmented Generation (RAG)</span><span>APIs</span><span>Data Storytelling</span><span>Product Thinking</span><span>Technology & Management</span></div></div></section>
 <section class="content" id="contact"><div class="wrap"><div class="section-kicker">05 / Contact</div><h2>Let’s make something meaningful.</h2><p class="intro">Open to connecting with people who enjoy learning, building, and exploring thoughtful ideas in technology.</p><div class="hero-actions" style="justify-content:flex-start"><a class="btn" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a class="btn outline" href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a></div><p class="meta">Remember to replace these general links with your profile URLs before publishing.</p></div></section>
 </main>
 <footer class="wrap"><span>© 2026 Annesha</span><span>One idea at a time. ♡</span></footer>
-  <div class="project-card">
-    <h3>Credit Risk Prediction</h3>
-    <p class="project-category">Machine Learning | Kaggle Project</p>
-
-    <p>
-        Worked on a credit risk prediction project using Python,
-        XGBoost, and Scikit-learn to analyze financial data and
-        predict potential loan defaults. Explored data patterns
-        and evaluated model performance using AUC-ROC.
-    </p>
-
-    <div class="tech-stack">
-        <span>Python</span>
-        <span>XGBoost</span>
-        <span>Scikit-learn</span>
-    </div>
-
-    <a href="YOUR_GITHUB_REPOSITORY_LINK"
-       target="_blank"
-       rel="noopener noreferrer"
-       class="project-link">
-        View Project →
-    </a>
-</div>
+  
   <!-- TECH TOOLKIT SECTION -->
 
 <style>
